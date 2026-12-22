@@ -2,6 +2,10 @@
 
 I built this interactive dashboard to show how a store is performing, using the Sample Superstore dataset from Kaggle. I made it with Python, Streamlit, Pandas and Plotly.
 
+**Live dashboard:** https://superstore-dashboard-fvwrynqqfnif7fdesoegyk.streamlit.app
+
+**PDF export:** [View dashboard.pdf](dashboard.pdf)
+
 ## What I included
 
 - Four key numbers at the top: Revenue, Average Order Value, Customer Acquisition Cost (CAC) and Churn Rate
@@ -24,5 +28,7 @@ I put the most important numbers first, then the overall trend and map, and the 
 
 ## How to run it
 
+```
 pip install -r requirements.txt
 streamlit run app.py
+```
