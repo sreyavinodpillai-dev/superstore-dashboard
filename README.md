@@ -6,6 +6,8 @@ I built this interactive dashboard to show how a store is performing, using the 
 
 **PDF export:** [View dashboard.pdf](dashboard.pdf)
 
+**Executive report:** [View executive_report.pdf](executive_report.pdf)
+
 ## What I included
 
 - Four key numbers at the top: Revenue, Average Order Value, Customer Acquisition Cost (CAC) and Churn Rate
